@@ -1,0 +1,3633 @@
+/* home page mobile */
+@media (min-width: 320px) and (max-width: 767px) {
+
+    /* navbar */
+    /* Top Row Layout (Logo Left, Hamburger Right) */
+    .nav-top-row {
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 10px;
+    }
+
+    /* Hide desktop NavLinks, Button, and desktop Search Bar */
+    .nav-links-col,
+    .nav-bottom-row {
+        display: none !important;
+    }
+
+    /* Logo Column (Ensure it's left) */
+    .nav-logo-col {
+        justify-content: flex-start;
+        width: 50%;
+    }
+
+    /* Hamburger Column Styling - SHOW on Mobile */
+    .nav-mobile-menu-col {
+        display: flex !important;
+        justify-content: flex-end;
+        align-items: center;
+        width: 50%;
+    }
+
+    /* Hamburger Button Styling */
+    .nav-mobile-menu-btn {
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    .nav-menu-toggle {
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 5px;
+        color: #000;
+    }
+
+    /* Hamburger Icon Size */
+    .nav-mobile-menu-col .nav-menu-toggle .nav-icon {
+        font-size: 2rem;
+        color: #000;
+    }
+
+    /* Mobile Menu Content (Opened Menu) */
+    .nav-mobile-content {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        background-color: white;
+        padding: 20px 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        z-index: 10;
+        position: absolute;
+        left: 0;
+    }
+
+    /* Mobile Links Wrapper */
+    .nav-mobile-links-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 20px;
+        padding: 10px 0;
+    }
+
+    .nav-mobile-link {
+        color: #000;
+        font-size: 1.2rem;
+        font-weight: 500;
+        text-decoration: none;
+        width: 100%;
+        text-align: center;
+        padding: 8px 0;
+        transition: background-color 0.3s;
+    }
+
+    .nav-mobile-link:hover {
+        color: white;
+        background-color: #4CAF50;
+        border-radius: 0 30px 0 20px;
+    }
+
+    /* Mobile Button Wrapper */
+    .nav-mobile-auth-wrapper {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+
+    /* Mobile Search Bar Wrapper */
+    .nav-mobile-search-wrapper {
+        display: flex;
+        justify-content: center;
+        padding: 0 20px;
+    }
+
+    /* Search Box in Mobile */
+    .nav-mobile-search-wrapper .nav-search-box {
+        width: 100%;
+        height: 45px;
+    }
+
+    /* Mobile Right Side Icons */
+    /* Wrapper for the few icons shown on mobile */
+    .navbar-mobile-icons-wrapper {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        flex-shrink: 0;
+    }
+
+    /* Common style for the circular background around the icons */
+    .icon-circle-wrapper {
+        width: 35px;
+        height: 35px;
+    }
+
+    /* Mobile Auth Icons Size (Notification, Cart, Heart, Headset) */
+    .nav-mobile-content .auth-icons-wrapper .nav-icon,
+    .nav-icon {
+        font-size: 1.4rem;
+        color: #fff;
+    }
+
+    /* Profile Image Wrapper */
+    .profile-image-wrapper {
+        width: 45px;
+        height: 45px;
+        cursor: pointer;
+    }
+
+    /* Mobile Dropdown */
+    /* Dropdown Menu Wrapper */
+    .navbar-profile-dropdown-wrapper {
+        position: relative;
+    }
+
+    /* Dropdown Menu Box (Yellow box) */
+    .navbar-profile-dropdown-menu {
+        position: absolute;
+        top: calc(100% + 10px);
+        left: -30px;
+        transform: translateX(-60%);
+        z-index: 1000;
+        background-color: #5cb85c;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        width: 280px;
+        padding: 10px 0;
+    }
+
+    /* Dropdown Header (My Accounts) */
+    .navbar-dropdown-header {
+        font-size: 1.1rem;
+        padding: 10px 15px 5px 15px;
+    }
+
+    /* Horizontal Divider Line */
+    .navbar-dropdown-divider {
+        margin: 5px 0;
+    }
+
+    /* Dropdown Menu Links */
+    .navbar-dropdown-link {
+        padding: 10px 15px;
+        font-size: 1rem;
+    }
+
+    /* home banner section */
+    /* right column: Hide the Image Column */
+    .hb-image-col {
+        display: none !important;
+        height: auto;
+    }
+
+    /* left column: Content Adjustments */
+    .hb-content-col {
+        width: 100% !important;
+        height: auto;
+    }
+
+    /* Content Wrapper: Centering and Padding */
+    .hb-content-wrapper {
+        padding: 50px 20px;
+        align-items: center;
+        text-align: center;
+    }
+
+    /* Main Heading Adjustments */
+    .hb-main-heading {
+        font-size: 2rem;
+        line-height: 1.2;
+        margin-bottom: 15px;
+    }
+
+    .hb-line-2 {
+        padding-left: 0;
+    }
+
+    /* Subtext */
+    .hb-subtext {
+        font-size: 0.9rem;
+        max-width: 100%;
+        margin-bottom: 25px;
+    }
+
+    /* Action Row */
+    .hb-action-row {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    /* Order Now Button */
+    .hb-order-btn {
+        margin-bottom: 25px;
+        margin-right: 0;
+        font-size: 1rem;
+    }
+
+    /* Rating Group Adjustments */
+    .hb-rating-group {
+        margin-left: 0 !important;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Profile Images Container */
+    .hb-profile-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 20px;
+        position: relative;
+    }
+
+    /* Plus Icon */
+    .hb-plus-icon {
+        position: absolute;
+        left: 165px;
+        bottom: 48px;
+        width: 30px;
+        height: 30px;
+    }
+
+    /* Profile Images */
+    .hb-profile-group {
+        margin-right: 15px;
+    }
+
+    /* Rating Text Alignment */
+    .hb-rating-text {
+        margin-left: 0;
+        line-height: 1.2;
+        text-align: center;
+        align-items: center;
+    }
+
+    /* feature highlight section */
+    .fh-heading {
+        font-size: 1.8rem;
+    }
+
+    .fh-subtext {
+        font-size: 1rem;
+        margin-bottom: 30px;
+        padding: 0 10px;
+    }
+
+    .fh-card-col {
+        padding: 10px;
+    }
+
+    .fh-card {
+        padding: 30px 20px;
+    }
+
+    .fh-icon-box {
+        margin-bottom: 10px;
+    }
+
+    /* popular categories section */
+    .pc-section {
+        padding: 20px 0;
+    }
+
+    /* Heading */
+    .pc-heading {
+        font-size: 1.4rem;
+        margin-bottom: 10px;
+    }
+
+    /* Column Padding */
+    .pc-card-col {
+        padding: 10px;
+    }
+
+    /* Image Height */
+    .pc-image-wrapper {
+        height: 180px;
+    }
+
+    /* Name */
+    .pc-name {
+        margin-top: 20px;
+        font-size: 0.95rem;
+    }
+
+    /* trending products section */
+    /* Section Padding Reduced */
+    .trending-products-section {
+        padding: 20px 0;
+    }
+
+    /* Heading Style */
+    .trending-main-heading {
+        font-size: 1.5rem;
+        margin-bottom: 25px;
+    }
+
+    /* Row Layout Changes */
+    .trending-products-row {
+        flex-direction: column;
+        gap: 20px;
+        padding: 0 10px;
+    }
+
+    /* Card Column Adjustment */
+    .trending-card-col {
+        max-width: 90%;
+        margin: 0 auto 15px auto;
+    }
+
+    /* Card Wrapper/Container */
+    .trending-card-wrapper {
+        padding: 10px;
+    }
+
+    /* Image Container */
+    .trending-card-image-container {
+        max-width: 150px;
+        height: 150px;
+        margin: 10px 0;
+    }
+
+    /* Details Wrapper Padding Reduced */
+    .trending-product-details-wrapper {
+        padding: 5px 0;
+    }
+
+    /* Price and Cart Row Padding Reduced */
+    .trending-price-cart-row {
+        padding: 0 10px;
+    }
+
+    /* Shop Now Button Adjustments */
+    .trending-card-shop-now-btn {
+        padding: 10px 25px;
+        font-size: 1rem;
+    }
+
+    /* customer review section */
+    .cr-section {
+        padding: 40px 0;
+    }
+
+    .cr-main-heading {
+        font-size: 1.5rem;
+    }
+
+    .cr-sub-heading {
+        font-size: 1rem;
+        margin-bottom: 30px;
+    }
+
+    .cr-intro-box {
+        padding: 15px 25px;
+        margin-bottom: 30px !important;
+    }
+
+    .cr-intro-text {
+        font-size: 1rem;
+    }
+
+    .cr-card {
+        padding: 25px;
+    }
+
+    .cr-card-col {
+        padding: 10px;
+    }
+
+    /* footer */
+    .ft-section {
+        padding: 30px 0 15px 0;
+    }
+
+    /* Main Row Adjustment */
+    .ft-main-row {
+        justify-content: flex-start;
+        margin-bottom: 0;
+    }
+
+    /* Individual Column */
+    .ft-col {
+        width: 100%;
+        padding: 0 20px;
+        margin-bottom: 25px;
+    }
+
+    /* Column 1: Logo and Brand */
+    .ft-logo-group {
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    .ft-logo {
+        width: 100px;
+        margin-bottom: 3px;
+    }
+
+    /* Headings and List Items */
+    .ft-heading {
+        font-size: 1.2rem;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    .ft-list {
+        text-align: center;
+    }
+
+    .ft-list li {
+        margin-bottom: 8px;
+        font-size: 1rem;
+        font-weight: 400;
+    }
+
+    /* Customer Support Specific */
+    .ft-support-list {
+        align-items: center;
+        text-align: center;
+    }
+
+    .ft-location {
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* Column 5: Social Icons */
+    .ft-social-icons {
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+
+    /* Separator and Copyright */
+    .ft-separator {
+        margin-top: 15px;
+        margin-bottom: 15px;
+    }
+
+    .ft-copyright {
+        font-size: 0.9rem;
+        font-weight: 500;
+    }
+
+    /* faq section */
+    .faq-main-heading {
+        font-size: 2rem;
+    }
+
+    .faq-question-bar {
+        padding: 12px 15px;
+    }
+
+    .faq-question-text {
+        font-size: 1rem;
+    }
+
+    .faq-icon-wrapper {
+        width: 30px;
+        height: 30px;
+        margin-left: 10px;
+    }
+
+    .faq-icon {
+        font-size: 1.3rem;
+    }
+
+    .faq-open .faq-answer-content {
+        padding: 0 15px 15px 15px;
+    }
+}
+
+/* home page tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    /* navbar */
+    .nav-header {
+        padding: 8px 0;
+    }
+
+    .nav-top-row {
+        justify-content: space-between;
+        padding: 0 15px;
+    }
+
+    /* Ensure desktop navigation components are explicitly visible and mobile components are hidden */
+    .nav-links-col,
+    .nav-auth-col,
+    .nav-bottom-row {
+        display: flex !important;
+    }
+
+    /* Hiding Mobile components */
+    .nav-mobile-menu-col,
+    .nav-mobile-menu-btn {
+        display: none !important;
+    }
+
+    /* Logo */
+    .nav-logo {
+        width: 80px;
+    }
+
+    /* Navigation Links Adjustment */
+    .nav-links-wrapper {
+        gap: 15px;
+    }
+
+    .nav-link {
+        font-size: 1rem;
+        padding: 5px 6px;
+    }
+
+    /* Register Button Adjustment (If authentication fails/not logged in) */
+    .nav-register-btn {
+        padding: 8px 12px;
+        font-size: 0.95rem;
+    }
+
+    /* Search Bar Adjustment */
+    .nav-bottom-row {
+        justify-content: center;
+        padding-top: 5px;
+    }
+
+    .nav-search-box {
+        height: 40px;
+    }
+
+    .nav-search-input {
+        font-size: 0.9rem;
+    }
+
+    .nav-search-icon {
+        font-size: 1.3rem;
+    }
+
+    /* Auth Icons Wrapper */
+    .auth-icons-wrapper {
+        display: flex;
+        align-items: center;
+    }
+
+    /* Icon Circle Wrapper */
+    .icon-circle-wrapper {
+        width: 35px;
+        height: 35px;
+    }
+
+    /* Icons within the circle */
+    .icon-circle-wrapper .nav-icon {
+        font-size: 1.2rem;
+        color: #fff;
+    }
+
+    /* Profile Image */
+    .profile-image-wrapper {
+        width: 40px;
+        height: 40px;
+    }
+
+    /* Profile Dropdown Positioning */
+    .navbar-profile-dropdown-menu {
+        top: calc(100% + 10px);
+        right: 0;
+        width: 250px;
+        border-radius: 10px;
+        padding: 10px 0;
+    }
+
+    /* Dropdown Header */
+    .navbar-dropdown-header {
+        font-size: 1.1rem;
+        padding: 5px 15px;
+    }
+
+    .navbar-dropdown-email-text {
+        font-size: 0.9rem;
+        padding-bottom: 5px;
+    }
+
+    /* Dropdown Menu Links */
+    .navbar-dropdown-link {
+        padding: 8px 15px;
+        font-size: 1rem;
+    }
+
+    /* home banner section */
+    /* Both Columns: Maintain Equal Height */
+    .hb-content-col,
+    .hb-image-col {
+        height: 320px;
+    }
+
+    /* Left Column Wrapper: Padding Adjustment */
+    .hb-content-wrapper {
+        padding: 25px 30px 25px 40px;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    /* Main Heading */
+    .hb-main-heading {
+        font-size: 2.2rem;
+        margin-bottom: 15px;
+    }
+
+    .hb-line-2 {
+        padding-left: 40px;
+    }
+
+    /* Subtext */
+    .hb-subtext {
+        font-size: 0.95rem;
+        margin-bottom: 20px;
+        max-width: 100%;
+    }
+
+    /* Action Row */
+    .hb-action-row {
+        align-items: center;
+    }
+
+    /* Button */
+    .hb-order-btn {
+        padding: 8px 25px;
+        font-size: 0.89rem;
+        white-space: nowrap;
+    }
+
+    /* Profile Group and Plus Icon */
+    .hb-profile-group {
+        width: 150px;
+    }
+
+    .hb-plus-icon {
+        width: 30px;
+        height: 30px;
+        font-size: 0.8rem;
+        left: 135px;
+        bottom: 30px;
+    }
+
+    /* Rating Text */
+    .hb-rating-text {
+        margin-left: 20px;
+    }
+
+    .hb-rating-score {
+        font-size: 0.95rem;
+    }
+
+    /* feature highlight section */
+    .fh-heading {
+        font-size: 1.7rem;
+        margin-bottom: 40px;
+    }
+
+    /* Column Padding */
+    .fh-card-col {
+        padding: 10px;
+    }
+
+    /* Card Internal Padding */
+    .fh-card {
+        padding: 30px 15px;
+    }
+
+    /* Center Icon Box */
+    .fh-icon-box {
+        margin: 0 auto 20px auto;
+    }
+
+    /* Left Alignment Adjustment for Content */
+    .fh-card-title,
+    .fh-card-description {
+        text-align: left;
+        padding-left: 10px;
+    }
+
+    .fh-card-title {
+        font-size: 1.2rem;
+    }
+
+    /* popular categories section */
+    /* Heading */
+    .pc-heading {
+        font-size: 1.7rem;
+        margin-bottom: 10px;
+    }
+
+    /* Column Padding */
+    .pc-card-col {
+        padding: 15px;
+    }
+
+    /* Image Height */
+    .pc-image-wrapper {
+        height: 200px;
+    }
+
+    /* trending products section */
+    /* Section Padding */
+    .trending-products-section {
+        padding: 20px 0;
+    }
+
+    /* Heading Style */
+    .trending-main-heading {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+    }
+
+    /* Row Spacing */
+    .trending-products-row {
+        gap: 30px;
+    }
+
+    /* Card Column Adjustment */
+    .trending-card-col {
+        max-width: 380px;
+        margin-bottom: 20px;
+    }
+
+    /* Card Wrapper/Container */
+    .trending-card-wrapper {
+        padding: 12px;
+    }
+
+    /* Image Container Size */
+    .trending-card-image-container {
+        max-width: 180px;
+        height: 180px;
+        margin: 12px 0;
+    }
+
+    /* Price and Cart Row */
+    .trending-price-cart-row {
+        padding: 0 12px;
+    }
+
+    /* Shop Now Button */
+    .trending-card-shop-now-btn {
+        padding: 11px 28px;
+        font-size: 1.05rem;
+    }
+
+    /* customer review section */
+    .cr-section {
+        padding: 30px 0;
+    }
+
+    /* Main Heading Adjustments */
+    .cr-main-heading {
+        font-size: 1.8rem;
+        margin-bottom: 10px;
+    }
+
+    /* Sub Heading Adjustments */
+    .cr-sub-heading {
+        font-size: 1.2rem;
+        margin-bottom: 30px;
+    }
+
+    /* Central Introductory Text Box Adjustments */
+    .cr-intro-box {
+        padding: 15px 30px;
+    }
+
+    .cr-intro-text {
+        font-size: 1.1rem;
+        font-weight: 500;
+    }
+
+    /* Review Cards */
+    .cr-card-col {
+        padding: 10px;
+    }
+
+    .cr-card {
+        padding: 25px;
+    }
+
+    /* Profile Image */
+    .cr-profile-img {
+        width: 80px;
+        height: 80px;
+        margin: 0 auto 10px auto;
+    }
+
+    /* Reviewer Name */
+    .cr-reviewer-name {
+        font-size: 1.2rem;
+    }
+
+    /* Star Rating */
+    .cr-star-rating {
+        margin-bottom: 10px;
+    }
+
+    /* Review Summary */
+    .cr-review-summary {
+        font-size: 1rem;
+        margin-bottom: 8px;
+    }
+
+    /* Review Detail (Orange Text) */
+    .cr-review-detail {
+        font-size: 0.8rem;
+    }
+
+    /* footer */
+    .ft-section {
+        padding: 40px 0 20px 0;
+    }
+
+    /* Main Row Alignment */
+    .ft-main-row {
+        justify-content: flex-start;
+        margin-bottom: 25px;
+    }
+
+    /* Individual Column */
+    .ft-col {
+        padding: 0 15px;
+        margin-bottom: 25px;
+    }
+
+    /* Column 1: Logo and Brand */
+    .ft-logo-group {
+        align-items: flex-start;
+        margin-bottom: 20px;
+    }
+
+    .ft-logo {
+        width: 100px;
+    }
+
+    /* Headings and List Items */
+    .ft-heading {
+        font-size: 1.3rem;
+        margin-bottom: 15px;
+        text-align: left;
+    }
+
+    .ft-list {
+        text-align: left;
+    }
+
+    .ft-list li {
+        margin-bottom: 8px;
+        font-size: 1rem;
+    }
+
+    /* Customer Support Specific */
+    .ft-support-list {
+        text-align: left;
+    }
+
+    .ft-location {
+        justify-content: flex-start;
+    }
+
+    /* Column 5: Social Icons */
+    .ft-social-icons {
+        justify-content: flex-start;
+    }
+
+    /* Separator and Copyright */
+    .ft-separator {
+        margin-top: 15px;
+        margin-bottom: 15px;
+    }
+
+    .ft-copyright {
+        font-size: 1rem;
+    }
+}
+
+/* home page laptop */
+@media (min-width: 1024px) and (max-width: 1300px) {
+
+    /* navbar */
+    .nav-header {
+        padding: 8px 0;
+    }
+
+    .nav-top-row {
+        justify-content: space-between;
+        padding: 0 15px;
+    }
+
+    /* Logo */
+    .nav-logo {
+        width: 90px;
+    }
+
+    /* Navigation Links Adjustment */
+    .nav-links-wrapper {
+        gap: 20px;
+    }
+
+    .nav-link {
+        font-size: 1.2rem;
+        padding: 5px 6px;
+    }
+
+    /* Register Button Adjustment */
+    .nav-register-btn {
+        padding: 8px 15px;
+        font-size: 1rem;
+    }
+
+    /* Search bar Adjustment */
+    .nav-bottom-row .col-lg-4 {
+        max-width: 350px;
+    }
+
+    /* Icon Circle Wrapper */
+    .icon-circle-wrapper {
+        width: 35px;
+        height: 35px;
+        margin-top: 80px;
+    }
+
+    /* Icons within the circle */
+    .icon-circle-wrapper .nav-icon {
+        font-size: 1.1rem;
+    }
+
+    /* Profile Image */
+    .profile-image-wrapper {
+        margin-top: 80px;
+        width: 40px;
+        height: 40px;
+    }
+
+    /* Profile Dropdown Positioning */
+    .navbar-profile-dropdown-menu {
+        top: calc(100% + 10px);
+        right: 0;
+        width: 280px;
+        padding: 10px 0;
+    }
+
+    /* Dropdown Header */
+    .navbar-dropdown-header {
+        font-size: 1.2rem;
+        padding: 5px 15px 8px 15px;
+    }
+
+    .navbar-dropdown-email-text {
+        font-size: 0.95rem;
+    }
+
+    /* Dropdown Menu Links */
+    .navbar-dropdown-link {
+        padding: 8px 15px;
+        font-size: 1.1rem;
+    }
+
+    /* home banner section */
+    /* Both Columns: Maintain Equal Height */
+    .hb-content-col,
+    .hb-image-col {
+        height: 380px;
+    }
+
+    /* Left Column Wrapper: Padding Adjustment */
+    .hb-content-wrapper {
+        padding: 40px 30px 40px 60px;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    /* Main Heading Adjustments */
+    .hb-main-heading {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+    }
+
+    .hb-line-2 {
+        padding-left: 30px;
+    }
+
+    /* Subtext */
+    .hb-subtext {
+        font-size: 1rem;
+        margin-bottom: 25px;
+        max-width: 90%;
+    }
+
+    /* Button */
+    .hb-order-btn {
+        padding: 10px 30px;
+        font-size: 1rem;
+        white-space: nowrap;
+    }
+
+    /* Profile Group and Plus Icon */
+    .hb-profile-group {
+        width: 140px;
+    }
+
+    .hb-plus-icon {
+        left: 135px;
+        bottom: 13px;
+    }
+
+    /* Rating Text */
+    .hb-rating-text {
+        margin-left: 45px;
+    }
+
+    .hb-rating-score {
+        font-size: 1rem;
+    }
+
+    /* footer */
+    .ft-section {
+        padding: 35px 0 18px 0;
+    }
+
+    /* Main Row Adjustment */
+    .ft-main-row {
+        margin-bottom: 25px;
+    }
+
+    /* Individual Column */
+    .ft-col {
+        padding: 0 10px;
+    }
+
+    /* Column 1: Logo Size */
+    .ft-logo {
+        width: 100px;
+    }
+
+    /* Headings and List Items */
+    .ft-heading {
+        font-size: 1.2rem;
+        margin-bottom: 15px;
+    }
+
+    .ft-list li {
+        margin-bottom: 8px;
+        font-size: 1rem;
+    }
+
+    /* Customer Support Specific */
+    .ft-support-list {
+        line-height: 1.5;
+    }
+
+    /* Column 5: Social Icons */
+    .ft-social-link {
+        width: 30px;
+        height: 30px;
+        font-size: 1rem;
+    }
+
+    /* Copyright */
+    .ft-copyright {
+        font-size: 1rem;
+    }
+}
+
+/* register model mobile */
+@media (min-width: 320px) and (max-width: 767px) {
+
+    /* regsiter model */
+    .register-modal-dialog {
+        max-width: 95%;
+        margin: 20px auto;
+    }
+
+    /* Hide the Image Column */
+    .register-image-col {
+        display: none !important;
+    }
+
+    /* Form Column Adjustments */
+    .register-form-col {
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+    /* Login Button & Forgot Password (Action Row) Adjustments */
+    .login-action-row {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-bottom: 20px;
+    }
+
+    /* Login Button */
+    .login-btn-modified {
+        width: 100%;
+        margin-bottom: 15px;
+        font-size: 1.1rem;
+        padding: 10px;
+    }
+
+    .register-form-control {
+        padding: 10px 12px;
+    }
+
+    .register-divider-text::before,
+    .register-divider-text::after {
+        width: 35%;
+    }
+}
+
+/* register model tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    /* Modal Dialog Width */
+    .register-modal-dialog {
+        max-width: 700px;
+        margin: 20px auto;
+    }
+
+    /* Image Column */
+    .register-image-col {
+        display: block !important;
+        min-height: 450px;
+        width: 45% !important;
+        flex: 0 0 45%;
+        max-width: 45%;
+    }
+
+    /* Form Column Adjustments */
+    .register-form-col {
+        width: 55% !important;
+        flex: 0 0 55%;
+        max-width: 55%;
+        padding: 30px;
+    }
+
+    /* Login Action Row */
+    .login-action-row {
+        flex-direction: row;
+    }
+
+    /* Login Button */
+    .login-btn-modified {
+        width: 40%;
+        font-size: 1.1rem;
+        padding: 10px;
+    }
+
+    /* Forgot Password Link */
+    .forgot-password-link {
+        font-size: 0.95rem;
+    }
+}
+
+/* register model laptop */
+@media (min-width: 1024px) and (max-width: 1300px) {
+
+    /* Modal Dialog Width */
+    .register-modal-dialog {
+        max-width: 1000px;
+        margin: 25px auto;
+    }
+
+    /* Image Column */
+    .register-image-col {
+        display: block !important;
+        min-height: 550px;
+        width: 58.33%;
+        flex: 0 0 58.33%;
+        max-width: 58.33%;
+    }
+
+    /* Form Column Adjustments */
+    .register-form-col {
+        width: 41.67%;
+        flex: 0 0 41.67%;
+        max-width: 41.67%;
+        padding: 35px;
+    }
+
+    /* Login Button Size */
+    .login-btn-modified {
+        width: 40%;
+        font-size: 1.1rem;
+        padding: 12px;
+    }
+
+    /* Forgot Password Link */
+    .forgot-password-link {
+        font-size: 1rem;
+    }
+}
+
+/* signup model mobile */
+@media (min-width: 320px) and (max-width: 767px) {
+
+    /* Modal Dialog Width */
+    .signup-modal-dialog {
+        max-width: 95%;
+        margin: 20px auto;
+    }
+
+    /* Hide the Image Column */
+    .signup-image-col {
+        display: none !important;
+    }
+
+    /* Form Column */
+    .signup-form-col {
+        width: 100% !important;
+        flex: 0 0 100%;
+        max-width: 100%;
+        padding: 30px 20px;
+    }
+
+    /* Title */
+    .signup-modal-title {
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+    }
+
+    /* Button Full Width and Centering */
+    .signup-submit-btn {
+        width: 100%;
+        padding: 12px;
+        font-size: 1.1rem;
+        margin-bottom: 20px;
+    }
+
+    /* Form Control */
+    .signup-form-control {
+        padding: 10px 12px;
+        margin-bottom: 15px;
+    }
+
+    /* Error Message */
+    .error-message {
+        margin-top: -10px;
+        margin-bottom: 15px;
+        font-size: 0.8rem;
+    }
+}
+
+/* signup model tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    /* Modal Dialog Width */
+    .signup-modal-dialog {
+        max-width: 850px;
+        margin: 25px auto;
+    }
+
+    /* Form and Image Column */
+    .signup-form-col,
+    .signup-image-col {
+        width: 50% !important;
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+
+    .signup-image-col {
+        display: block !important;
+        min-height: 450px;
+    }
+
+    /* Form Column Adjustments */
+    .signup-form-col {
+        padding: 30px;
+    }
+
+    /* Button Size Adjustment */
+    .signup-submit-btn {
+        width: 60%;
+        font-size: 1.1rem;
+        padding: 12px;
+    }
+
+    /* Title */
+    .signup-modal-title {
+        font-size: 2.2rem;
+        margin-bottom: 25px;
+    }
+
+    /* Password Input Group */
+    .signup-password-input-group:not(:has(+ .error-message)) {
+        margin-bottom: 25px;
+    }
+
+    /* error message */
+    .error-message {
+        margin-bottom: 15px;
+    }
+}
+
+/* signup model laptop */
+@media (min-width: 1024px) and (max-width: 1300px) {
+
+    /* Modal Dialog Width */
+    .signup-modal-dialog {
+        max-width: 1100px;
+        margin: 25px auto;
+    }
+
+    /* Form and Image Column Sizing */
+    .signup-form-col {
+        width: 41.67% !important;
+        flex: 0 0 41.67%;
+        max-width: 41.67%;
+        padding: 40px;
+    }
+
+    .signup-image-col {
+        display: block !important;
+        width: 58.33% !important;
+        flex: 0 0 58.33%;
+        max-width: 58.33%;
+        min-height: 500px;
+    }
+
+    /* Button Size Adjustment */
+    .signup-submit-btn {
+        width: 45%;
+        padding: 15px 25px;
+        font-size: 1.2rem;
+    }
+
+    /* Title */
+    .signup-modal-title {
+        font-size: 2.3rem;
+        margin-bottom: 30px;
+    }
+
+    /* Input Field */
+    .signup-form-control {
+        margin-bottom: 25px;
+    }
+
+    .error-message {
+        margin-bottom: 25px;
+    }
+
+    .signup-password-input-group {
+        margin-bottom: 5px;
+    }
+
+    .signup-password-input-group+.signup-submit-btn {
+        margin-top: 30px;
+    }
+}
+
+/* blogs page mobile */
+@media (min-width: 320px) and (max-width: 767px) {
+
+    /* blogs and updates section */
+    .blog-main-heading {
+        font-size: 2rem;
+    }
+
+    .blog-sub-text {
+        font-size: 1rem;
+    }
+
+    .blog-title {
+        font-size: 1.2rem;
+    }
+
+    .blog-text {
+        font-size: 0.9rem;
+    }
+
+    .blog-image-wrapper {
+        display: none !important;
+    }
+
+    /* review and rating section */
+    .review-rating-section {
+        padding: 20px 15px;
+    }
+
+    /* Image Wrapper and Image */
+    .review-rating-image-wrapper {
+        margin-left: 0;
+        max-width: 90%;
+        margin: 0 auto 20px auto;
+        display: block;
+    }
+
+    .review-rating-main-image {
+        max-height: 250px;
+        object-fit: cover;
+    }
+
+    /* Review Content Wrapper */
+    .review-rating-content-wrapper {
+        text-align: center;
+        padding-left: 0;
+    }
+
+    /* Review Title (Review) */
+    .review-rating-title {
+        font-size: 1.5rem;
+        margin-bottom: 5px;
+    }
+
+    /* Star Icon */
+    .review-rating-star-icon {
+        font-size: 2rem;
+        margin-right: 0.5rem;
+    }
+
+    /* Rating Number (4.8) */
+    .review-rating-number {
+        font-size: 3rem;
+        font-weight: 700;
+    }
+
+    /* Review Count (345 Reviews) */
+    .review-rating-count {
+        font-size: 1.1rem;
+        margin-top: 5px;
+    }
+
+    /* Rating Display Flex Wrapper */
+    .review-rating-display-flex {
+        justify-content: center !important;
+    }
+}
+
+/* blogs page tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    /* blogs and updates section */
+    /* Main Heading Style */
+    .blog-main-heading {
+        font-size: 2rem;
+        font-weight: 600;
+        margin-bottom: 2rem;
+    }
+
+    /* Sub-text Style */
+    .blog-sub-text {
+        font-size: 1.1rem;
+        line-height: 1.5;
+        max-width: 900px;
+        margin: 0 auto 1.5rem;
+    }
+
+    /* Blog Item Styles */
+    .blog-item {
+        margin-bottom: 25px;
+    }
+
+    /* Icon (The round green circle) */
+    .icon-circle {
+        width: 30px;
+        height: 30px;
+    }
+
+    /* Dropdown Icon (Inside the circle) */
+    .blog-dropdown-icon {
+        font-size: 1rem;
+    }
+
+    /* Blog Title */
+    .blog-title {
+        font-size: 1.25rem;
+        margin-bottom: 10px;
+    }
+
+    /* Blog Text */
+    .blog-text {
+        font-size: 1rem;
+        line-height: 1.4;
+    }
+
+    /* Image Wrapper and Image */
+    .blog-image-wrapper {
+        margin-top: -50px;
+    }
+
+    .blog-main-image {
+        max-height: 380px;
+    }
+
+    /* review and rating section */
+    .review-rating-section {
+        padding: 30px 25px;
+    }
+
+    /* Image Wrapper and Image */
+    .review-rating-image-wrapper {
+        max-width: 100%;
+        margin-top: 0;
+    }
+
+    .review-rating-main-image {
+        max-height: 350px;
+        object-fit: cover;
+    }
+
+    /* Review Content Wrapper */
+    .review-rating-content-wrapper {
+        padding-left: 0.5rem;
+    }
+
+    /* Review Title (Review) */
+    .review-rating-title {
+        font-size: 1.6rem;
+        margin-bottom: 8px;
+    }
+
+    /* Star Icon */
+    .review-rating-star-icon {
+        font-size: 2.5rem;
+        margin-right: 0.5rem;
+    }
+
+    /* Rating Number (4.8) */
+    .review-rating-number {
+        font-size: 3rem;
+        font-weight: 700;
+    }
+
+    /* Review Count (345 Reviews) */
+    .review-rating-count {
+        font-size: 1.2rem;
+        margin-top: 8px;
+    }
+}
+
+/* contact us page tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    /* contact section */
+    .contact-section {
+        padding: 25px 0;
+    }
+
+    .contact-main-heading {
+        font-size: 1.8rem;
+        margin-bottom: 1.5rem;
+    }
+
+    /* White Background Card/Wrapper */
+    .contact-card-wrapper {
+        padding: 15px;
+    }
+
+    /* Image Column and Wrapper (Left Side)- */
+    .contact-image-col {
+        justify-content: flex-start !important;
+        margin-bottom: 0 !important;
+    }
+
+    .contact-image-wrapper {
+        max-width: 90%;
+        height: 100%;
+    }
+
+    /* Content (Right Side) */
+    .contact-content-box {
+        padding-right: 0px;
+        padding-left: 20px;
+        text-align: left !important;
+    }
+
+    .contact-text-content {
+        font-size: 1.1rem;
+        line-height: 1.5;
+        margin-bottom: 8px;
+        text-align: left;
+    }
+
+    /* support contact section */
+    .support-contact-section {
+        padding: 30px 0;
+    }
+
+    /* Top Content Text */
+    .support-main-text {
+        font-size: 1.15rem;
+        margin-bottom: 1.5rem;
+    }
+
+    /* Left Column Wrapper - Content Area */
+    .support-details-wrapper {
+        padding-right: 15px !important;
+    }
+
+    /* Green Support Boxes */
+    .support-box {
+        padding: 12px;
+    }
+
+    .support-box-title {
+        font-size: 1.1rem;
+        margin-bottom: 10px;
+        justify-content: flex-start;
+    }
+
+    .support-info {
+        font-size: 0.95rem;
+    }
+
+    /* Social Icons */
+    .support-follow-on-title {
+        font-size: 1.1rem;
+        margin-bottom: 8px;
+    }
+
+    /* Social Link Anchor Tag (Icons and Text Label Container) */
+    .support-social-link {
+        margin-right: 18px;
+    }
+
+    /* General Icon Styling */
+    .support-social-icon {
+        font-size: 1.6rem;
+    }
+
+    /* Social Label Text */
+    .support-social-label {
+        font-size: 0.8rem;
+    }
+
+    /* Image Styles (Right Side) */
+    .support-image-wrapper {
+        max-height: 800px;
+    }
+}
+
+/* about us page mobile */
+@media (min-width: 320px) and (max-width: 767px) {
+
+    /* about section */
+    .about-section {
+        padding: 20px 0;
+    }
+
+    .about-main-heading {
+        font-size: 1.8rem;
+        margin-bottom: 1.5rem;
+    }
+
+    /* Content Section 1 */
+    .about-subtitle-green {
+        font-size: 1.3rem;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .about-title-large {
+        font-size: 1.4rem;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    .about-body-text {
+        font-size: 1rem;
+        line-height: 1.5;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    /* Founder Details */
+    .about-founder-details {
+        margin-top: 20px;
+    }
+
+    .about-founder-name {
+        font-size: 1.3rem;
+        margin-bottom: 5px;
+    }
+
+    .about-founder-role {
+        font-size: 1.1rem;
+    }
+
+    /* Image 1 Styles (Left Side) */
+    .about-image-wrapper-1 {
+        max-width: 90%;
+        margin: 0 auto 20px auto;
+    }
+
+    .about-main-image-1 {
+        max-height: 300px;
+    }
+
+    /* Image 2 Styles (Full Width) */
+    .about-full-width-image-container {
+        margin-top: 20px;
+    }
+
+    .about-full-width-image {
+        max-height: 250px;
+    }
+
+    /* our team section */
+    .our-team-section {
+        padding: 30px 0;
+    }
+
+    .team-main-title {
+        font-size: 1.8rem;
+    }
+
+    .team-subtitle-green {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+    }
+
+    .team-member-image {
+        height: 300px;
+    }
+
+    .team-member-name {
+        font-size: 1.2rem;
+    }
+
+    .team-member-role {
+        font-size: 0.9rem;
+    }
+}
+
+/* about us page tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    /* about section */
+    .about-section {
+        padding: 30px 0;
+    }
+
+    .about-main-heading {
+        font-size: 2rem;
+        margin-bottom: 2rem;
+    }
+
+    /* Content Section 1 */
+    .about-subtitle-green {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+
+    .about-title-large {
+        font-size: 1.6rem;
+        margin-bottom: 20px;
+    }
+
+    .about-body-text {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    /* Founder Details */
+    .about-founder-details {
+        margin-top: 25px;
+        text-align: left !important;
+    }
+
+    .about-founder-name {
+        font-size: 1.3rem;
+        margin-bottom: 8px;
+    }
+
+    .about-founder-role {
+        font-size: 1.1rem;
+    }
+
+    /* Image 1 Styles (Left Side) */
+    .about-main-image-1 {
+        max-height: 350px;
+    }
+
+    /* Image 2 Styles (Full Width) */
+    .about-full-width-image {
+        max-height: 400px;
+    }
+
+    /* our team section */
+    .our-team-section {
+        padding: 30px 0;
+    }
+
+    .team-main-title {
+        font-size: 2.2rem;
+    }
+
+    .team-subtitle-green {
+        font-size: 2.2rem;
+        margin-bottom: 35px;
+    }
+
+    .team-member-image {
+        height: 280px;
+    }
+
+    .team-member-name {
+        font-size: 1.25rem;
+    }
+
+    .team-member-role {
+        font-size: 0.95rem;
+    }
+}
+
+/* category page mobile */
+@media (min-width: 320px) and (max-width: 767px) {
+
+    /* stationery product card section */
+    .product-card-wrapper {
+        padding: 5px;
+    }
+
+    .product-card-container {
+        padding: 10px;
+    }
+
+    /* Header Adjustments */
+    .product-card-header {
+        margin-bottom: 8px;
+    }
+
+    .product-card-offer-tag {
+        font-size: 0.9rem;
+        font-weight: 700;
+    }
+
+    /* Product Name */
+    .product-card-name-top {
+        font-size: 0.85rem;
+    }
+
+    /* Image */
+    .product-card-image-container {
+        height: 120px;
+        margin-bottom: 10px;
+    }
+
+    /* Footer (Price and Cart) */
+    .product-card-price-info {
+        font-size: 1.4rem;
+    }
+
+    .product-card-cart-icon-wrapper {
+        padding: 8px;
+    }
+
+    .product-card-cart-icon {
+        size: 18px;
+    }
+
+    /* Action Row (Button and Profile Group) */
+    .product-card-shop-action-row {
+        padding-top: 8px;
+    }
+
+    .product-card-shop-now-btn {
+        padding: 8px 15px;
+        font-size: 0.9rem;
+    }
+
+    /* Profile Group */
+    .product-card-profile-group-img {
+        height: 30px;
+        margin-right: -8px;
+    }
+
+    .product-card-plus-icon {
+        width: 20px;
+        height: 20px;
+        font-size: 0.7rem;
+        margin-left: 8px;
+    }
+}
+
+/* category page tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    /* Page Heading */
+    .categories-stationary-main-heading {
+        font-size: 1.7rem;
+    }
+
+    /* stationary product card section */
+    /* Card Container & Content */
+    .product-card-wrapper {
+        padding: 8px;
+    }
+
+    .product-card-container {
+        padding: 12px;
+    }
+
+    /* Offer Tag & Name */
+    .product-card-offer-tag {
+        font-size: 1rem;
+    }
+
+    .product-card-name-top {
+        font-size: 0.9rem;
+    }
+
+    /* Image */
+    .product-card-image-container {
+        height: 140px;
+        margin-bottom: 12px;
+    }
+
+    /* Footer (Price and Cart) */
+    .product-card-price-info {
+        font-size: 1.5rem;
+    }
+
+    .product-card-cart-icon-wrapper {
+        padding: 9px;
+    }
+
+    /* Action Row (Button and Profile Group) */
+    .product-card-shop-now-btn {
+        padding: 9px 18px;
+        font-size: 0.95rem;
+    }
+
+    /* Profile Group */
+    .product-card-profile-group-img {
+        height: 35px;
+    }
+
+    .product-card-plus-icon {
+        width: 25px;
+        height: 25px;
+        font-size: 0.9rem;
+    }
+}
+
+/* category page laptop */
+@media (min-width: 1024px) and (max-width: 1300px) {
+
+    /* Page Heading */
+    .categories-stationary-main-heading {
+        font-size: 1.8rem;
+    }
+
+    /* stationary product card section */
+    /* Card Container & Content Sizing */
+    .product-card-wrapper {
+        padding: 10px;
+    }
+
+    .product-card-container {
+        padding: 15px;
+    }
+
+    /* Offer Tag & Name Adjustments */
+    .product-card-header {
+        margin-bottom: 12px;
+    }
+
+    .product-card-offer-tag {
+        font-size: 0.89rem;
+    }
+
+    .product-card-name-top {
+        font-size: 0.95rem;
+        margin-bottom: 12px;
+    }
+
+    /* Image Adjustments */
+    .product-card-image-container {
+        height: 170px;
+        margin-bottom: 15px;
+    }
+
+    /* Footer (Price and Cart) Adjustments */
+    .product-card-footer {
+        margin-bottom: 15px;
+    }
+
+    .product-card-price-info {
+        font-size: 1.5rem;
+    }
+
+    .product-card-cart-icon-wrapper {
+        padding: 10px;
+    }
+
+    /* Action Row (Button and Profile Group) */
+    .product-card-shop-action-row {
+        padding-top: 10px;
+    }
+
+    .product-card-shop-now-btn {
+        padding: 10px;
+        font-size: 1rem;
+        white-space: nowrap;
+    }
+
+    /* Profile Group */
+    .product-card-profile-group-img {
+        height: 40px;
+    }
+
+    .product-card-plus-icon {
+        width: 25px;
+        height: 25px;
+        font-size: 0.9rem;
+    }
+}
+
+/* wishlist page mobile */
+@media (min-width: 320px) and (max-width: 767px) {
+
+    .wishlist-main-heading {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    /* Wishlist Grid Structure */
+    .wishlist-header-grid {
+        display: none;
+    }
+
+    .wishlist-row {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+        margin-bottom: 15px;
+    }
+
+    .wishlist-cell {
+        width: 100%;
+        padding: 8px 0;
+        min-height: auto;
+        justify-content: flex-start;
+    }
+
+    .product-col,
+    .name-col,
+    .price-col,
+    .date-col,
+    .stock-col,
+    .cart-col {
+        flex: 0 0 auto;
+        width: 100%;
+        padding-left: 0;
+        justify-content: flex-start;
+        border-bottom: 1px dashed #eee;
+    }
+
+    /* Image Column */
+    .product-col {
+        order: 1;
+        border-bottom: none;
+        margin-bottom: 10px;
+    }
+
+    .wishlist-product-img {
+        width: 80px;
+        height: 80px;
+        object-fit: cover;
+    }
+
+    /* Name and Price */
+    .name-col {
+        order: 2;
+        font-size: 1.1rem;
+    }
+
+    .price-col {
+        order: 3;
+        font-size: 1rem;
+        font-weight: 700;
+    }
+
+    /* Status and Date */
+    .date-col {
+        order: 4;
+        font-size: 0.85rem;
+    }
+
+    .stock-col {
+        order: 5;
+        font-size: 0.9rem;
+    }
+
+    /* Add to Cart Button */
+    .cart-col {
+        order: 6;
+        border-bottom: none;
+        margin-top: 10px;
+    }
+
+    .wishlist-add-to-cart-btn {
+        width: 100%;
+        padding: 10px;
+    }
+
+    /* Footer Actions */
+    .wishlist-actions-footer {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 0;
+    }
+
+    .wishlist-actions-footer>.col-6 {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .wishlist-footer-btns-wrapper {
+        order: 1;
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+        margin-bottom: 15px;
+    }
+
+    .add-all-to-cart-btn {
+        width: 100%;
+        max-width: 250px;
+        order: 2;
+        padding: 12px 20px;
+    }
+}
+
+/* wishlist page tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .wishlist-section-container {
+        padding: 30px 10px;
+    }
+
+    .wishlist-main-heading {
+        font-size: 1.8rem;
+    }
+
+    /* Wishlist Grid Structure */
+    .wishlist-header-grid,
+    .wishlist-row {
+        padding: 12px 15px;
+        font-size: 0.95rem;
+    }
+
+    .wishlist-cell {
+        padding: 0 5px;
+    }
+
+    /* Image column */
+    .product-col {
+        flex: 0 0 100px;
+    }
+
+    .wishlist-product-img {
+        width: 80px;
+    }
+
+    /* Name column */
+    .name-col {
+        flex: 1.5;
+        font-size: 0.95rem;
+    }
+
+    /* Date Added and Stock Status columns */
+    .date-col,
+    .stock-col {
+        flex: 0 0 100px;
+        font-size: 0.85rem;
+    }
+
+    /* Add to Cart Button */
+    .cart-col {
+        flex: 0 0 130px;
+    }
+
+    .wishlist-add-to-cart-btn {
+        padding: 7px 12px;
+        font-size: 0.85rem;
+    }
+
+    /* Footer Actions */
+    .wishlist-actions-footer {
+        padding: 15px 0;
+    }
+
+    .wishlist-footer-btns-wrapper {
+        gap: 15px;
+    }
+
+    .clear-wishlist-text {
+        font-size: 0.9rem;
+    }
+
+    .add-all-to-cart-btn {
+        padding: 8px 15px;
+        font-size: 0.9rem;
+    }
+
+    .add-all-to-cart-btn svg {
+        width: 14px;
+        height: 14px;
+    }
+}
+
+/* product description page mobile */
+@media (min-width: 320px) and (max-width: 767px) {
+
+    /* product details section */
+    .product-details-card-row {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .product-details-image-wrapper {
+        min-height: auto;
+        margin-bottom: 20px;
+    }
+
+    .product-details-main-img {
+        max-height: 300px;
+    }
+
+    .product-details-info-wrapper {
+        padding-left: 0;
+    }
+
+    .product-details-action-row {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .product-details-cart-action-group {
+        flex-grow: 1;
+    }
+
+    .product-details-buy-now-btn {
+        flex-grow: 1;
+    }
+
+    .product-details-profile-group {
+        margin-left: 0;
+        margin-top: 10px;
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* product review section */
+    /* Left Section: Overall Rating Styling Adjustments */
+    .product-review-summary-left {
+        padding-right: 0;
+        border-right: none;
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .product-review-star-icon {
+        font-size: 3rem;
+    }
+
+    .product-review-rating-score {
+        font-size: 3rem;
+    }
+
+    /* Right Section: Star Distribution Bars Styling Adjustments */
+    .product-review-bars-right {
+        padding-left: 0;
+        width: 100%;
+    }
+
+    .product-review-bar-item {
+        align-items: center;
+        margin-bottom: 12px;
+    }
+
+    .product-review-star-label {
+        width: 65px;
+        font-size: 0.9rem;
+    }
+}
+
+/* product description page tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    /* product details section */
+    .product-details-section {
+        padding: 20px 0;
+    }
+
+    .product-details-card-row {
+        padding: 20px;
+    }
+
+    /* Image Styles  */
+    .product-details-image-wrapper {
+        min-height: 350px;
+    }
+
+    .product-details-image-container {
+        padding: 10px;
+    }
+
+    .product-details-main-img {
+        max-height: 350px;
+    }
+
+    /* Info Styles */
+    .product-details-info-wrapper {
+        padding-left: 15px;
+    }
+
+    .product-details-name {
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+    }
+
+    .product-details-description-heading {
+        font-size: 1.2rem;
+        margin-bottom: 15px;
+    }
+
+    .product-details-description-text {
+        font-size: 1rem;
+    }
+
+    /* Action Row Styles */
+    .product-details-action-row {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .product-details-add-to-cart-btn,
+    .product-details-buy-now-btn {
+        font-size: 1rem;
+        padding: 8px 15px;
+    }
+
+    /* Profile Group */
+    .product-details-profile-group {
+        margin-left: 5px;
+    }
+
+    /* product review section */
+    /* Container/Title Adjustments */
+    .product-review-container {
+        padding: 30px 25px;
+    }
+
+    .product-review-title {
+        font-size: 2rem;
+    }
+
+    /* Left Section: Overall Rating Styling Adjustments */
+    .product-review-summary-left {
+        border-right: 1px solid #000;
+        padding-right: 30px;
+        margin-bottom: 0;
+    }
+
+    .product-review-star-icon {
+        font-size: 3.8rem;
+    }
+
+    .product-review-rating-score {
+        font-size: 3.8rem;
+    }
+
+    /* Right Section: Star Distribution Bars Styling Adjustments */
+    .product-review-bars-right {
+        padding-left: 30px;
+    }
+
+    .product-review-bar-item {
+        margin-bottom: 12px;
+    }
+}
+
+/* cart page mobile */
+@media (min-width: 320px) and (max-width: 767px) {
+
+    /* Main Cart Page Container */
+    .cart-page-section {
+        padding-top: 10px;
+    }
+
+    /* Background Overlay (Cart Items List) */
+    .cart-page-bg-overlay {
+        max-width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+        border-radius: 0;
+        min-height: auto;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+    }
+
+    /* Cart Content Container */
+    .cart-content-container {
+        margin-top: 10px;
+        padding: 0 10px;
+    }
+
+    /* Hide Header on Mobile */
+    .cart-header-row {
+        display: none;
+    }
+
+    /* Individual Item Row */
+    .cart-item-row {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+        border: 1px solid #ccc;
+        border-bottom: none;
+        margin-bottom: 10px;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        background-color: #ffffff;
+    }
+
+    /* General Column Adjustments */
+    .cart-item-row>div {
+        width: 100%;
+        padding: 5px 0;
+        text-align: left;
+    }
+
+    /* Product Column - Image and Name */
+    .cart-item-product-content {
+        flex-direction: row;
+        align-items: center !important;
+        text-align: left;
+        justify-content: flex-start;
+        padding-bottom: 10px;
+        border-bottom: 1px dashed #eee;
+    }
+
+    .cart-item-image {
+        width: 80px;
+        height: 80px;
+        margin-right: 15px;
+        margin-left: 0;
+    }
+
+    .cart-item-name-col {
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .cart-item-name {
+        font-size: 1rem;
+    }
+
+    .cart-item-remove-icon {
+        align-self: flex-start;
+    }
+
+    /* Quantity Control */
+    .cart-item-quantity {
+        justify-content: flex-start;
+        padding-top: 10px;
+        border-bottom: 1px dashed #eee;
+        padding-bottom: 10px;
+    }
+
+    /* Price and Subtotal - Display on separate lines */
+    .cart-item-price-unit {
+        font-size: 1rem;
+        font-weight: 600;
+        margin-top: 0;
+        padding-left: 10px;
+    }
+
+    .cart-item-price-text {
+        font-size: 1rem;
+        font-weight: 500;
+    }
+
+    .cart-item-subtotal {
+        justify-content: space-between;
+        padding-right: 0;
+        padding-top: 10px;
+    }
+
+    .cart-item-subtotal::before {
+        content: "Item Subtotal:";
+        font-weight: 500;
+    }
+
+    /* Order Summary Section */
+    .cart-summary-container {
+        max-width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+        padding: 0 10px 20px 10px;
+    }
+
+    .cart-summary-card {
+        padding: 20px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .cart-summary-title {
+        font-size: 1.3rem;
+        margin-bottom: 15px;
+    }
+
+    .cart-summary-item-row {
+        font-size: 0.95rem;
+        padding: 6px 0;
+    }
+
+    .cart-summary-total-value {
+        font-size: 1.2rem;
+    }
+}
+
+/* cart page tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    /* Main Cart Page Container */
+    .cart-page-section {
+        padding-top: 30px;
+    }
+
+    /* Background Overlay (Cart Items List) */
+    .cart-page-bg-overlay {
+        max-width: 95%;
+        min-height: 450px;
+        margin-bottom: 30px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        border-radius: 12px;
+    }
+
+    /* Header Row Styling */
+    .cart-header-row {
+        padding: 10px 15px;
+        font-size: 0.95rem;
+    }
+
+    .cart-header-col {
+        padding: 10px;
+    }
+
+    /* Individual Item Row Styling */
+    .cart-item-row {
+        padding: 15px 15px;
+        align-items: center;
+    }
+
+    /* Product Column */
+    .cart-item-product-content {
+        flex-direction: row;
+        align-items: center !important;
+        text-align: left;
+        justify-content: flex-start;
+    }
+
+    .cart-item-image {
+        width: 70px;
+        height: 70px;
+        margin-right: 15px;
+    }
+
+    /* Names Column */
+    .cart-item-name-col {
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .cart-item-name {
+        font-size: 1rem;
+    }
+
+    .cart-item-price-unit {
+        font-size: 0.85rem;
+    }
+
+    /* Quantity Control */
+    .cart-item-quantity {
+        justify-content: center;
+    }
+
+    .cart-quantity-control {
+        border-radius: 4px;
+    }
+
+    .cart-quantity-btn {
+        padding: 4px 8px;
+        font-size: 0.9rem;
+    }
+
+    .cart-quantity-value {
+        padding: 4px 12px;
+        font-size: 0.9rem;
+    }
+
+    /* Subtotal Column */
+    .cart-item-subtotal {
+        padding-right: 0;
+    }
+
+    .cart-item-price-text {
+        font-size: 1rem;
+    }
+
+    /* order summary section */
+    .cart-summary-container {
+        max-width: 95%;
+        padding-bottom: 30px;
+    }
+
+    .cart-summary-card {
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    .cart-summary-title {
+        font-size: 1.4rem;
+        margin-bottom: 15px;
+        padding-bottom: 8px;
+    }
+
+    .cart-summary-item-row {
+        font-size: 0.95rem;
+        padding: 6px 0;
+    }
+
+    .cart-total-row {
+        padding: 8px 0;
+        font-size: 1.1rem;
+    }
+
+    /* Aligning Total value */
+    .cart-summary-total-value {
+        width: 70px;
+    }
+
+    /* Checkout Button */
+    .cart-checkout-btn {
+        padding: 10px;
+        font-size: 1rem;
+        margin-top: 10px;
+    }
+}
+
+/* checkout page mobile */
+@media (min-width: 320px) and (max-width: 767px) {
+
+    /* Overall Page Section */
+    .checkout-page-section {
+        padding: 20px 0;
+    }
+
+    /* Billing Details Card (Green Background) */
+    .checkout-billing-card {
+        padding: 20px;
+    }
+
+    .checkout-billing-title {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+
+    /* Form Fields */
+    .checkout-input,
+    .checkout-select {
+        padding: 8px 10px;
+        font-size: 0.95rem;
+    }
+
+    /* Order Summary Card */
+    .checkout-summary-card {
+        margin-top: 20px;
+    }
+
+    /* Place Order Button */
+    .checkout-place-order-btn {
+        width: 80%;
+        padding: 12px;
+        font-size: 1rem;
+        margin-top: 15px;
+    }
+
+    /* Error Messages */
+    .error1-message {
+        font-size: 0.8rem;
+    }
+}
+
+/* checkout page tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    /* Overall Page Section */
+    .checkout-page-section {
+        padding: 40px 0;
+    }
+
+    /* Billing Details Card (Green Background) */
+    .checkout-billing-card {
+        padding: 30px;
+    }
+
+    .checkout-billing-title {
+        font-size: 1.6rem;
+        margin-bottom: 25px;
+    }
+
+    /* Form Fields */
+    .checkout-input,
+    .checkout-select {
+        padding: 10px 15px;
+        font-size: 1rem;
+    }
+
+    /* Order Summary Card */
+    .checkout-summary-card {
+        margin-top: 20px;
+    }
+
+    /* Place Order Button */
+    .checkout-place-order-btn {
+        width: 50%;
+        padding: 15px;
+        font-size: 1.15rem;
+        margin-top: 20px;
+    }
+}
+
+/* payment page mobile */
+@media (min-width: 320px) and (max-width: 767px) {
+
+    .payment-header-green {
+        font-size: 1.1rem;
+        padding: 12px 15px;
+    }
+
+    .payment-one-tab-text {
+        align-self: center;
+        padding: 0;
+        margin-bottom: 15px;
+    }
+
+    .payment-image-col {
+        border-bottom: 1px solid #eee;
+        padding-bottom: 20px;
+    }
+
+    .payment-options-col {
+        padding: 20px 15px 5px;
+    }
+
+    .confirm-payment-btn-wrapper {
+        justify-content: center;
+        padding: 20px 15px 25px 15px;
+    }
+
+    .confirm-payment-btn {
+        width: 95%;
+    }
+}
+
+/* thank you page mobile */
+@media (min-width: 320px) and (max-width: 767px) {
+
+    .thankyou-content-wrapper {
+        padding: 0 10px;
+    }
+
+    /* Header */
+    .thankyou-main-heading {
+        font-size: 1.4rem;
+    }
+
+    /* Order Info Row (Yellow Box) */
+    .thankyou-info-row {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .thankyou-info-row>div {
+        width: 100%;
+        padding: 0;
+    }
+
+    .info-label {
+        font-size: 0.9rem;
+        margin-bottom: 2px;
+    }
+
+    .info-value {
+        font-size: 0.9rem;
+        margin: 0;
+        word-break: break-all;
+    }
+
+    /* Download Button */
+    .thankyou-download-button-col {
+        width: 100%;
+        padding: 0;
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    .download-btn {
+        width: 95%;
+        max-width: 300px;
+        padding: 10px 15px;
+        font-size: 0.9rem;
+    }
+
+    /* Order Details */
+    .thankyou-order-details-heading {
+        font-size: 1.1rem;
+    }
+
+    .thankyou-products-heading {
+        font-size: 1rem;
+    }
+
+    /* Product List */
+    .thankyou-product-item {
+        padding: 8px 10px;
+    }
+
+    .thankyou-product-image-col {
+        flex: 0 0 30px;
+        max-width: 50px;
+        padding-right: 8px;
+    }
+
+    .thankyou-product-img-container {
+        width: 50px;
+        height: 50px;
+    }
+
+    .thankyou-product-name-col {
+        flex: 1;
+        padding-left: 20px;
+    }
+
+    .thankyou-product-name {
+        font-size: 0.85rem;
+    }
+
+    .thankyou-product-price-col {
+        flex: 0 0 70px;
+        max-width: 70px;
+    }
+
+    .thankyou-product-price {
+        font-size: 0.9rem;
+    }
+
+    /* Summary Lines */
+    .thankyou-summary-section {
+        padding-left: 0;
+    }
+
+    .thankyou-summary-line {
+        padding: 8px 12px;
+        margin-bottom: 8px;
+    }
+
+    .thankyou-summary-label,
+    .thankyou-summary-value {
+        font-size: 0.9rem;
+    }
+
+    /* Final Total */
+    .thankyou-total-section {
+        padding: 12px 15px;
+    }
+
+    .thankyou-total-label {
+        font-size: 1rem;
+    }
+
+    .thankyou-total-value {
+        font-size: 1.1rem;
+    }
+}
+
+/* thank you page tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .thankyou-content-wrapper {
+        max-width: 1000px;
+        padding: 0 20px;
+    }
+
+    /* Header */
+    .thankyou-main-heading {
+        font-size: 1.8rem;
+    }
+
+    /* Order Info Row (Yellow Box) */
+    .thankyou-info-row {
+        flex-direction: row;
+        align-items: center;
+        padding: 12px 18px;
+        gap: 8px;
+    }
+
+    .thankyou-info-row>div {
+        width: auto;
+        padding: 0 5px;
+    }
+
+    .info-label {
+        font-size: 1.1rem;
+        margin-bottom: 5px;
+    }
+
+    .info-value {
+        font-size: 1rem;
+        margin: 0;
+    }
+
+    /* Download Button */
+    .thankyou-download-button-col {
+        justify-content: center;
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+
+    .download-btn {
+        min-width: 140px;
+        max-width: 160px;
+        padding: 10px 15px;
+        font-size: 0.9rem;
+    }
+
+    /* Product List */
+    .thankyou-product-item {
+        padding: 12px 15px;
+    }
+
+    .thankyou-product-image-col {
+        flex: 0 0 70px;
+        max-width: 70px;
+    }
+
+    .thankyou-product-name {
+        font-size: 1.1rem;
+    }
+
+    .thankyou-product-price-col {
+        flex: 0 0 100px;
+        max-width: 100px;
+    }
+
+    .thankyou-product-price {
+        font-size: 1.1rem;
+    }
+
+    /* Summary Lines */
+    .thankyou-summary-line {
+        padding: 12px 15px;
+    }
+
+    .thankyou-summary-label,
+    .thankyou-summary-value {
+        font-size: 1rem;
+    }
+
+    /* Final Total */
+    .thankyou-total-section {
+        padding: 15px 15px;
+    }
+
+    .thankyou-total-label {
+        font-size: 1.1rem;
+    }
+
+    .thankyou-total-value {
+        font-size: 1.3rem;
+    }
+}
+
+/* help page mobile */
+@media (min-width: 320px) and (max-width: 767px) {
+
+    /* help section */
+    .help-section-container {
+        padding: 20px 0;
+    }
+
+    /* Form Column */
+    .help-form-col {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 10px;
+    }
+
+    /* Form Wrapper */
+    .help-form-wrapper {
+        padding: 20px;
+    }
+
+    /* Image Column */
+    .help-image-col {
+        display: none !important;
+    }
+
+    /* Form Inputs */
+    .help-label {
+        font-size: 0.95rem;
+    }
+
+    .help-input {
+        padding: 10px;
+        font-size: 0.95rem;
+    }
+
+    /* Submit Button */
+    .help-submit-col {
+        justify-content: center;
+    }
+
+    .help-submit-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .help-form-row {
+        gap: 15px;
+    }
+}
+
+/* help page tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    /* help section */
+    .help-section-container {
+        padding: 40px 0;
+    }
+
+    /* Form Column */
+    .help-form-col {
+        flex: 0 0 55%;
+        max-width: 55%;
+        padding: 0 15px;
+    }
+
+    /* Form Wrapper */
+    .help-form-wrapper {
+        padding: 25px;
+    }
+
+    /* Image Column */
+    .help-image-col {
+        display: flex !important;
+        flex: 0 0 45%;
+        max-width: 45%;
+        padding-left: 15px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Image Wrapper */
+    .help-image-wrapper {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* Input Fields */
+    .help-label {
+        font-size: 1rem;
+    }
+
+    .help-input {
+        padding: 10px 12px;
+        font-size: 1rem;
+    }
+
+    /* Submit Button */
+    .help-submit-col {
+        justify-content: flex-end;
+    }
+
+    .help-submit-btn {
+        width: auto;
+        min-width: 180px;
+    }
+
+    .help-form-row {
+        gap: 10px;
+    }
+}
+
+/* shop now page mobile */
+@media (min-width: 320px) and (max-width: 767px) {
+
+    .sn-page-section {
+        padding: 15px 0;
+    }
+
+    .sn-main-heading {
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+    }
+
+    /* Filter Sidebar Column */
+    .sn-sidebar-col {
+        width: 100%;
+        padding: 0 10px;
+        order: 1;
+    }
+
+    /* Filter Button */
+    .sn-filter-button-container {
+        max-width: 100%;
+        justify-content: space-between;
+        padding: 10px 20px;
+    }
+
+    .sn-filter-text {
+        font-size: 1.1rem;
+        margin-right: 0;
+    }
+
+    .sn-images-permanent-container {
+        padding: 10px 0;
+    }
+
+    /* Main Product Content */
+    .sn-products-col {
+        width: 100%;
+        padding: 0 10px;
+        order: 2;
+    }
+
+    /* Product Listing Grid */
+    .product-listing-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    /* Mobile Offcanvas Filter (Modal Overlay) */
+    .sn-mobile-filter-modal-overlay {
+        justify-content: flex-start;
+    }
+
+    /* Mobile Sidebar Specific Styles (Overlay content) */
+    .sn-mobile-filter-modal-overlay .filter-sidebar-container {
+        width: 280px;
+    }
+
+    /* Filter Sidebar Content Styling */
+    .filter-sidebar-heading {
+        font-size: 1.3rem;
+    }
+
+    .filter-sidebar-submit-btn {
+        padding: 8px 20px;
+        font-size: 0.95rem;
+    }
+}
+
+/* shop now page tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .sn-page-section {
+        padding: 25px 0;
+    }
+
+    .sn-main-heading {
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+    }
+
+    /* Filter Sidebar Column */
+    .sn-sidebar-col {
+        padding: 0 10px;
+    }
+
+    /* Filter Button */
+    .sn-filter-button-container {
+        max-width: 200px;
+        padding: 12px 18px;
+    }
+
+    .sn-filter-text {
+        font-size: 1.1rem;
+    }
+
+    /* Permanent Images Section */
+    .sn-images-permanent-container {
+        padding: 15px 0;
+    }
+
+    /* Main Product Content */
+    .sn-products-col {
+        padding: 0 10px;
+    }
+
+    /* Product Listing Grid */
+    .product-listing-grid {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 25px;
+    }
+}
+
+/* shop now page laptop */
+@media (min-width: 1024px) and (max-width: 1300px) {
+
+    .sn-page-section {
+        padding: 30px 10px;
+    }
+
+    .sn-main-heading {
+        font-size: 2rem;
+        margin-bottom: 25px;
+    }
+
+    /* Filter Sidebar Column */
+    .sn-sidebar-col {
+        padding: 0 10px;
+    }
+
+    /* Filter Button */
+    .sn-filter-button-container {
+        max-width: 220px;
+    }
+
+    /* Main Product Content */
+    .sn-products-col {
+        padding: 0 10px;
+    }
+
+    /* Product Listing Grid */
+    .product-listing-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+}
+
+/* my account page mobile */
+@media (min-width: 320px) and (max-width: 767px) {
+
+    /* full-page-wrapper */
+    /* main-content-wrapper */
+    /* my-account-section */
+    .my-account-section {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    /* my-account-row */
+    .my-account-row {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    /* Sidebar (DashboardSidebar.jsx) */
+    .my-account-sidebar-col {
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+
+    /* sidebar-wrapper */
+    /* sidebar-link-button */
+    .sidebar-link-button {
+        padding: 15px 20px;
+        font-size: 1.1rem;
+        height: 60px;
+        margin-bottom: 15px;
+    }
+
+    /* Logout Button */
+    .logout-button {
+        margin-top: 10px;
+    }
+
+    /* Content Area Styles (LogoutConfirmation.jsx) */
+    .my-account-content-col {
+        padding: 0 15px;
+    }
+
+    /* Logout Confirmation */
+    /* logout-content-wrapper */
+    .logout-content-wrapper-style-1 {
+        justify-content: center;
+        padding-top: 15px;
+    }
+
+    /* logout-container */
+    .logout-container-style-1 {
+        max-width: 100%;
+        margin: 0;
+        text-align: center;
+    }
+
+    /* logout-header */
+    .logout-header-style-1 {
+        font-size: 1.5rem;
+        margin-bottom: 30px;
+    }
+
+    /* logout-question */
+    .logout-question-style-1 {
+        font-size: 1.1rem;
+        margin-bottom: 20px;
+    }
+
+    /* Yes, Logout Button */
+    .logout-button-yes-style-1 {
+        padding: 10px 25px;
+        font-size: 1.1rem;
+        height: 45px;
+        width: 100%;
+    }
+
+    /* password manager section */
+    /* Component Wrapper */
+    .password-manager-wrapper {
+        padding: 20px;
+    }
+
+    /* Input Field */
+    .password-manager-input-style {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    /* Update Button */
+    .password-manager-update-btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+        width: 100%;
+    }
+
+    /* Input Label */
+    .password-manager-label {
+        margin-bottom: 10px;
+    }
+
+    /* Forgot Link */
+    .password-manager-forgot-link {
+        font-size: 0.85rem;
+    }
+
+    .password-manager-btn-col {
+        margin-top: 15px;
+    }
+
+    /* personal info section */
+    /* Component Wrapper */
+    .personal-info-wrapper {
+        padding-top: 10px;
+        padding-right: 15px;
+        padding-bottom: 20px;
+        padding-left: 15px;
+    }
+
+    /* Input Field */
+    .personal-info-input-style {
+        padding: 10px 15px;
+        font-size: 0.95rem;
+    }
+
+    /* Update Button */
+    .personal-info-update-btn {
+        width: 100%;
+        padding: 12px 20px;
+        font-size: 1rem;
+    }
+
+    /* Input Label */
+    .personal-info-label {
+        margin-bottom: 5px;
+    }
+}
+
+/* my account page tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    /* Sidebar (DashboardSidebar.jsx) */
+    /* my-account-sidebar-col */
+    .my-account-sidebar-col {
+        padding-right: 40px;
+        padding-left: 15px;
+    }
+
+    /* sidebar-link-button */
+    .sidebar-link-button {
+        padding: 15px 120px;
+        font-size: 1.2rem;
+        height: 75px;
+        margin-bottom: 15px;
+    }
+
+    /* Content Area */
+    /* my-account-content-col */
+    .my-account-content-col {
+        padding: 0 15px;
+    }
+
+    /* Logout Confirmation */
+    /* logout-content-wrapper */
+    .logout-content-wrapper-style-1 {
+        justify-content: center;
+        padding-top: 20px;
+    }
+
+    /* logout-container */
+    .logout-container-style-1 {
+        max-width: 400px;
+        text-align: left;
+    }
+
+    /* logout-header */
+    .logout-header-style-1 {
+        font-size: 1.6rem;
+        margin-bottom: 40px;
+    }
+
+    /* logout-question */
+    .logout-question-style-1 {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+    }
+
+    /* Yes, Logout Button */
+    .logout-button-yes-style-1 {
+        padding: 12px 25px;
+        font-size: 1.2rem;
+        height: 50px;
+    }
+
+    /* password manager section */
+    /* Component Wrapper */
+    .password-manager-wrapper {
+        padding: 20px 40px;
+    }
+
+    /* Input Field */
+    .password-manager-input-style {
+        padding: 12px 25px;
+        font-size: 0.95rem;
+    }
+
+    /* Update Button */
+    .password-manager-update-btn {
+        padding: 12px 25px;
+        font-size: 1rem;
+        width: auto;
+    }
+
+    /* Input Label */
+    .password-manager-label {
+        margin-bottom: 12px;
+    }
+
+    /* personal info section */
+    /* Component Wrapper */
+    .personal-info-wrapper {
+        padding-top: 20px;
+        padding-right: 30px;
+        padding-bottom: 30px;
+        padding-left: 40px;
+    }
+
+    /* Input Field */
+    .personal-info-input-style {
+        padding: 12px 18px;
+        font-size: 1rem;
+    }
+
+    /* Update Button */
+    .personal-info-update-btn {
+        padding: 14px 35px;
+        font-size: 1.05rem;
+        width: auto;
+    }
+
+    /* Input Group */
+    .personal-info-input-group {
+        margin-bottom: 25px;
+    }
+}
+
+/* my account page laptop */
+@media (min-width: 1024px) and (max-width: 1300px) {
+
+    .my-account-section {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    /* Sidebar (DashboardSidebar.jsx) */
+    /* my-account-sidebar-col */
+    .my-account-sidebar-col {
+        padding-right: 60px;
+        padding-left: 20px;
+    }
+
+    .sidebar-link-button {
+        padding: 20px 150px;
+        font-size: 1.3rem;
+        height: 90px;
+        margin-bottom: 20px;
+        border-radius: 15px;
+        box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Content Area Styles */
+    .my-account-content-col {
+        padding-left: 130px;
+        padding-right: 20px;
+    }
+
+    /* Logout Confirmation section */
+    /* logout-content-wrapper */
+    .logout-content-wrapper-style-1 {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        height: auto;
+        padding-top: 25px;
+    }
+
+    /* logout-container */
+    .logout-container-style-1 {
+        background-color: transparent;
+        padding: 0;
+        border-radius: 0;
+        box-shadow: none;
+        max-width: 450px;
+        width: 100%;
+        margin: 0;
+        text-align: left;
+    }
+
+    .logout-header-style-1 {
+        font-size: 1.7rem;
+        margin-bottom: 50px;
+    }
+
+    .logout-question-style-1 {
+        font-size: 1.3rem;
+        margin-bottom: 25px;
+    }
+
+    .logout-button-yes-style-1 {
+        padding: 12px 30px;
+        font-size: 1.3rem;
+        height: 50px;
+    }
+
+    /* password manager section */
+    /* Component Wrapper */
+    .password-manager-wrapper {
+        padding: 20px 60px;
+    }
+
+    /* Input Field */
+    .password-manager-input-style {
+        padding: 13px 30px;
+        font-size: 1rem;
+    }
+
+    /* Update Button */
+    .password-manager-update-btn {
+        padding: 12px 30px;
+        font-size: 1rem;
+        width: auto;
+    }
+
+    /* personal info section */
+    /* Component Wrapper */
+    .personal-info-wrapper {
+        padding-top: 25px;
+        padding-right: 50px;
+        padding-bottom: 30px;
+        padding-left: 70px;
+    }
+
+    /* Input Field */
+    .personal-info-input-style {
+        padding: 15px 40px;
+        font-size: 1rem;
+    }
+
+    /* Update Button */
+    .personal-info-update-btn {
+        padding: 15px 40px;
+        font-size: 1.1rem;
+        width: auto;
+    }
+}
